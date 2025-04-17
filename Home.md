@@ -36,14 +36,6 @@ Project Title: IoMT Security Toolkit
 Institution: NMIMS
 Guided By: Prof. Ratnesh Chaturvedi
  
-📂 Repo Structure
-├── src/                  # OMNeT++ simulation files  
-├── GUI/                  # Interface module (Tkinter-based)  
-├── docs/                 # Documentation and images  
-├── attacks/              # Bash files for executing custom attacks  
-├── reports/              # Final report, PRD, and project deck  
-└── README.md             # Project overview  
- 
 📺 Watch the Demo Series
 Check out our six-part video series on YouTube demonstrating attacks and countermeasures on different IoMT devices.
 🔗 [YouTube Playlist Link – Add once uploaded]
