@@ -38,8 +38,8 @@ Guided By: Prof. Ratnesh Chaturvedi
  
 📺 Watch the Demo Series
 Check out our six-part video series on YouTube demonstrating attacks and countermeasures on different IoMT devices.
-🔗 [YouTube Playlist Link – Add once uploaded]
- 
+🔗 Securing IoMT: A Deep Dive into Healthcare Device Security :
+https://youtube.com/playlist?list=PL6PQTa3xY4uN0p3FX6eiqqK1fG0ZXfugo&si=Ed_aIJ2RxZ213ptD
 📬 Contact
 For questions, collaborations, or project insights:
 📧 [broskifam21@gmail.com](mailto:broskifam21@gmail.com)
